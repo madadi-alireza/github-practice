@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# LaTeX auxiliary files
+*.aux
+*.out
+*.synctex.gz
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Licences and secrets
+*.lic
+gamslice.txt
